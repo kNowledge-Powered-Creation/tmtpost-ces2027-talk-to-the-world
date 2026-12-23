@@ -1,0 +1,1659 @@
+{
+ "speakers": [
+  {
+   "slug": "abulikemu-abulimiti-amu",
+   "name": {
+    "zh": "阿木",
+    "en": "Abulikemu Abulimiti (Amu)"
+   },
+   "title": {
+    "zh": "联想集团副总裁、中国区战略及业务拓展副总裁",
+    "en": "Lenovo Vice President, Vice President of China Strategy and Business Development"
+   },
+   "avatar": "/guests/abulikemu-abulimiti-amu.jpg",
+   "sessions": [
+    {
+     "id": "d2-7",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:00 - 15:00",
+     "title": {
+      "zh": "AI将如何重塑我们的生活与生产？",
+      "en": "How Will AI Reshape Our Lives and Work?"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "liang-chen",
+   "name": {
+    "zh": "陈亮",
+    "en": "Liang Chen"
+   },
+   "title": {
+    "zh": "火星加速器创始人兼CEO",
+    "en": "Mars Booster CEO"
+   },
+   "avatar": "/guests/liang-chen.jpg",
+   "sessions": [
+    {
+     "id": "d2-8",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "从“实验室”到“生活间”：具身智能的商业化破局与生态构建",
+      "en": "From the “Lab” to Everyday Life: Commercial Breakthroughs and Ecosystem Building for Embodied Intelligence"
+     },
+     "role": "host"
+    }
+   ]
+  },
+  {
+   "slug": "zhaoen-dai",
+   "name": {
+    "zh": "戴照恩",
+    "en": "Zhaoen Dai"
+   },
+   "title": {
+    "zh": "微光科技CEO",
+    "en": "MICROLUMIN CEO"
+   },
+   "avatar": "/guests/zhaoen-dai.jpg",
+   "sessions": [
+    {
+     "id": "d2-3",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "端侧智能的边界之争，谁会是下一个“AI原生终端”？",
+      "en": "The Battle for On-Device Intelligence: Who Will Be the Next “AI-Native Terminal”?"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "james-fang",
+   "name": {
+    "zh": "方玮嘉",
+    "en": "James Fang"
+   },
+   "title": {
+    "zh": "光翼Bilight CTO",
+    "en": "Bilight CTO"
+   },
+   "avatar": "/guests/james-fang.jpg",
+   "sessions": [
+    {
+     "id": "d3-5",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "13:30 - 14:30",
+     "title": {
+      "zh": "全球创新demo show",
+      "en": "Global Innovation Demo Show"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "tiger-feng",
+   "name": {
+    "zh": "Tiger Feng",
+    "en": "Tiger Feng"
+   },
+   "title": {
+    "zh": "不同集团 VP，BeBeBus VP",
+    "en": "BUTONG GROUP VP, BeBeBus VP"
+   },
+   "avatar": "/guests/tiger-feng.jpg",
+   "sessions": [
+    {
+     "id": "d3-7",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "15:30 - 16:30",
+     "title": {
+      "zh": "出海实战攻略之2.0",
+      "en": "Global Expansion Playbook 2.0"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "fu-sheng",
+   "name": {
+    "zh": "傅盛",
+    "en": "Fu Sheng"
+   },
+   "title": {
+    "zh": "猎豹移动创始人兼CEO、猎户星空董事长",
+    "en": "Chairman & CEO of Cheetah Mobile, president of OrionStar"
+   },
+   "avatar": "/guests/fu-sheng.jpg",
+   "sessions": []
+  },
+  {
+   "slug": "li-huang",
+   "name": {
+    "zh": "黄立",
+    "en": "Li Huang"
+   },
+   "title": {
+    "zh": "软通动力信息技术（集团）股份有限公司 国际业务总裁",
+    "en": "Executive Vice President & President of International Business, iSoftStone Information Technology (Group) Co., Ltd."
+   },
+   "avatar": "/guests/li-huang.jpg",
+   "sessions": [
+    {
+     "id": "d3-2",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "10:00 - 10:30",
+     "title": {
+      "zh": "从“中国服务”到“全球智能”：全栈能力如何破局海外市场",
+      "en": "From “China Services” to “Global Intelligence”: How Full-Stack Capabilities Break into Overseas Markets"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "noah-herschman",
+   "name": {
+    "zh": "Noah Herschman",
+    "en": "Noah Herschman"
+   },
+   "title": {
+    "zh": "BlueConnect Partners Partner",
+    "en": "BlueConnect Partners Partner"
+   },
+   "avatar": "/guests/noah-herschman.jpg",
+   "sessions": [
+    {
+     "id": "d3-6",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "智能硬件出海的生死关和护城河",
+      "en": "The Make-or-Break Challenges and Moats of Smart Hardware Going Global"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "ningzhe-hou",
+   "name": {
+    "zh": "侯宁喆",
+    "en": "Ningzhe Hou"
+   },
+   "title": {
+    "zh": "猿声先达科技创始人兼CEO",
+    "en": "Founder and CEO of Ensuring Technology"
+   },
+   "avatar": "/guests/ningzhe-hou.jpg",
+   "sessions": [
+    {
+     "id": "d3-5",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "13:30 - 14:30",
+     "title": {
+      "zh": "全球创新demo show",
+      "en": "Global Innovation Demo Show"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "woo-hu",
+   "name": {
+    "zh": "胡岳",
+    "en": "Woo Hu"
+   },
+   "title": {
+    "zh": "长曜创新创始人兼CEO",
+    "en": "Airseekers CEO"
+   },
+   "avatar": "/guests/woo-hu.jpg",
+   "sessions": [
+    {
+     "id": "d3-6",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "智能硬件出海的生死关和护城河",
+      "en": "The Make-or-Break Challenges and Moats of Smart Hardware Going Global"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "jian-huang",
+   "name": {
+    "zh": "黄健",
+    "en": "Jian Huang"
+   },
+   "title": {
+    "zh": "倍思海外品牌与市场负责人",
+    "en": "Head of Overseas Branding and Marketing, Baseus"
+   },
+   "avatar": "/guests/jian-huang.jpg",
+   "sessions": [
+    {
+     "id": "d3-3",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "智能时代，全球品牌科技新名片",
+      "en": "In the Age of Intelligence: The New Tech Identity of Global Brands"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "jasmine-jiang",
+   "name": {
+    "zh": "JASMINE JIANG",
+    "en": "JASMINE JIANG"
+   },
+   "title": {
+    "zh": "明石管理基金 SVP",
+    "en": "SUNSTONE SVP"
+   },
+   "avatar": "/guests/jasmine-jiang.jpg",
+   "sessions": [
+    {
+     "id": "d3-7",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "15:30 - 16:30",
+     "title": {
+      "zh": "出海实战攻略之2.0",
+      "en": "Global Expansion Playbook 2.0"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "ge-jin",
+   "name": {
+    "zh": "金戈",
+    "en": "Ge Jin"
+   },
+   "title": {
+    "zh": "灵御智能CEO",
+    "en": "Dexteleop Intelligence CEO"
+   },
+   "avatar": "/guests/ge-jin.jpg",
+   "sessions": [
+    {
+     "id": "d2-8",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "从“实验室”到“生活间”：具身智能的商业化破局与生态构建",
+      "en": "From the “Lab” to Everyday Life: Commercial Breakthroughs and Ecosystem Building for Embodied Intelligence"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "david-kaplan",
+   "name": {
+    "zh": "David Kaplan",
+    "en": "David Kaplan"
+   },
+   "title": {
+    "zh": "CTA Smart Home Board  Member/Audio Board Member，BlueConnect Partners  Senior Partner",
+    "en": "CTA Smart Home Board Member/Audio Board Member, BlueConnect Partners Senior Partner"
+   },
+   "avatar": "/guests/david-kaplan.jpg",
+   "sessions": [
+    {
+     "id": "d2-13",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "19:10 - 19:30",
+     "title": {
+      "zh": "中美差异视角下的智能消费电子及本地化风险",
+      "en": "Closed-Door Briefing: Smart Consumer Electronics Through the Lens of China–U.S. Differences and Localization Risks"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "wei-li",
+   "name": {
+    "zh": "李炜",
+    "en": "Wei Li"
+   },
+   "title": {
+    "zh": "海信视像科技总裁",
+    "en": "President of Hisense Visual Technology Co., Ltd."
+   },
+   "avatar": "/guests/wei-li.jpg",
+   "sessions": [
+    {
+     "id": "d2-9",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "16:00 - 17:00",
+     "title": {
+      "zh": "技术突围・场景破局：中国RGB-Mini LED的全球进阶之路",
+      "en": "Technological Breakthroughs, Scenario Innovation: China’s RGB Mini LED Path to Global Advancement"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "greg-liu",
+   "name": {
+    "zh": "刘国瑞",
+    "en": "Greg Liu"
+   },
+   "title": {
+    "zh": "天音出海创始人兼CEO",
+    "en": "Founder & CEO of TELLING"
+   },
+   "avatar": "/guests/greg-liu.jpg",
+   "sessions": [
+    {
+     "id": "d3-7",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "15:30 - 16:30",
+     "title": {
+      "zh": "出海实战攻略之2.0",
+      "en": "Global Expansion Playbook 2.0"
+     },
+     "role": "host"
+    }
+   ]
+  },
+  {
+   "slug": "xiangming-liu",
+   "name": {
+    "zh": "刘湘明",
+    "en": "Xiangming Liu"
+   },
+   "title": {
+    "zh": "钛媒体联合创始人联席CEO、ITvalue发起理事",
+    "en": "Co-founder & Co-CEO of TMTPost Group, Initiating Director of ITValue"
+   },
+   "avatar": "/guests/xiangming-liu.jpg",
+   "sessions": [
+    {
+     "id": "d1-4",
+     "dayLabel": {
+      "zh": "1月6日",
+      "en": "Jan 6"
+     },
+     "time": "13:00 - 14:00",
+     "title": {
+      "zh": "AI重塑工业：从技术革命到产业新范式",
+      "en": "AI Reshaping Industry: From Technological Revolution to a New Industrial Paradigm"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d2-3",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "端侧智能的边界之争，谁会是下一个“AI原生终端”？",
+      "en": "The Battle for On-Device Intelligence: Who Will Be the Next “AI-Native Terminal”?"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d2-7",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:00 - 15:00",
+     "title": {
+      "zh": "AI将如何重塑我们的生活与生产？",
+      "en": "How Will AI Reshape Our Lives and Work?"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d2-9",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "16:00 - 17:00",
+     "title": {
+      "zh": "技术突围・场景破局：中国RGB-Mini LED的全球进阶之路",
+      "en": "Technological Breakthroughs, Scenario Innovation: China’s RGB Mini LED Path to Global Advancement"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d3-2",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "10:00 - 10:30",
+     "title": {
+      "zh": "从“中国服务”到“全球智能”：全栈能力如何破局海外市场",
+      "en": "From “China Services” to “Global Intelligence”: How Full-Stack Capabilities Break into Overseas Markets"
+     },
+     "role": "host"
+    }
+   ]
+  },
+  {
+   "slug": "lyn-lu",
+   "name": {
+    "zh": "陆佳宇",
+    "en": "Lyn Lu"
+   },
+   "title": {
+    "zh": "蓝标亿动海外品牌营销负责人",
+    "en": "BlueMedia Global Brand Marketing Manager"
+   },
+   "avatar": "/guests/lyn-lu.jpg",
+   "sessions": [
+    {
+     "id": "d3-3",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "智能时代，全球品牌科技新名片",
+      "en": "In the Age of Intelligence: The New Tech Identity of Global Brands"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "liping-ma",
+   "name": {
+    "zh": "马丽萍",
+    "en": "Liping Ma"
+   },
+   "title": {
+    "zh": "墨鱼旅行CEO",
+    "en": "MOYU TRAVEL CEO"
+   },
+   "avatar": "/guests/liping-ma.jpg",
+   "sessions": [
+    {
+     "id": "d3-7",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "15:30 - 16:30",
+     "title": {
+      "zh": "出海实战攻略之2.0",
+      "en": "Global Expansion Playbook 2.0"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "micheal-meng",
+   "name": {
+    "zh": "孟佳",
+    "en": "Micheal Meng"
+   },
+   "title": {
+    "zh": "追觅科技扫地机事业部总裁",
+    "en": "President of Dreame Robotic Vacuums Unit"
+   },
+   "avatar": "/guests/micheal-meng.jpg",
+   "sessions": [
+    {
+     "id": "d3-3",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "智能时代，全球品牌科技新名片",
+      "en": "In the Age of Intelligence: The New Tech Identity of Global Brands"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "jase-qiang",
+   "name": {
+    "zh": "Jase Qiang",
+    "en": "Jase Qiang"
+   },
+   "title": {
+    "zh": "HTC VIVE robotics ounding member",
+    "en": "Founding member, HTC VIVE Robotics"
+   },
+   "avatar": "/guests/jase-qiang.jpg",
+   "sessions": [
+    {
+     "id": "d2-8",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "从“实验室”到“生活间”：具身智能的商业化破局与生态构建",
+      "en": "From the “Lab” to Everyday Life: Commercial Breakthroughs and Ecosystem Building for Embodied Intelligence"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "megan-ramm",
+   "name": {
+    "zh": "Megan Ramm",
+    "en": "Megan Ramm"
+   },
+   "title": {
+    "zh": "Uber Ads Global Head of Sales",
+    "en": "Uber Ads Global Head of Sales"
+   },
+   "avatar": "/guests/megan-ramm.jpg",
+   "sessions": [
+    {
+     "id": "d2-15",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "19:40 - 20:10",
+     "title": {
+      "zh": "全球本地化营销秘籍",
+      "en": "Closed-Door Sharing : Secrets of Global Localization Marketing"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "charlie-ruan",
+   "name": {
+    "zh": "Charlie Ruan",
+    "en": "Charlie Ruan"
+   },
+   "title": {
+    "zh": "蓝标传媒集团高级副总裁、Madhouse CEO",
+    "en": "Senior Vice President of BlueFocus Communication Group, CEO of Madhouse"
+   },
+   "avatar": "/guests/charlie-ruan.jpg",
+   "sessions": [
+    {
+     "id": "d2-15",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "19:40 - 20:10",
+     "title": {
+      "zh": "全球本地化营销秘籍",
+      "en": "Closed-Door Sharing : Secrets of Global Localization Marketing"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "fei-ruan",
+   "name": {
+    "zh": "阮飞",
+    "en": "Fei Ruan"
+   },
+   "title": {
+    "zh": "日初资本执行董事",
+    "en": "Dayone Capital Executive Director"
+   },
+   "avatar": "/guests/fei-ruan.jpg",
+   "sessions": [
+    {
+     "id": "d3-6",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "智能硬件出海的生死关和护城河",
+      "en": "The Make-or-Break Challenges and Moats of Smart Hardware Going Global"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "chenxing-shi",
+   "name": {
+    "zh": "史晨星",
+    "en": "Chenxing Shi"
+   },
+   "title": {
+    "zh": "联想创投",
+    "en": "Lenovo Capital"
+   },
+   "avatar": "/guests/chenxing-shi.jpg",
+   "sessions": [
+    {
+     "id": "d2-8",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "从“实验室”到“生活间”：具身智能的商业化破局与生态构建",
+      "en": "From the “Lab” to Everyday Life: Commercial Breakthroughs and Ecosystem Building for Embodied Intelligence"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "jihong-shi",
+   "name": {
+    "zh": "施纪鸿",
+    "en": "Jihong Shi"
+   },
+   "title": {
+    "zh": "新秀集团董事局主席",
+    "en": "Chairman of the Board of Directors of NEWCOMER Group"
+   },
+   "avatar": "/guests/jihong-shi.jpg",
+   "sessions": [
+    {
+     "id": "d3-7",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "15:30 - 16:30",
+     "title": {
+      "zh": "出海实战攻略之2.0",
+      "en": "Global Expansion Playbook 2.0"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "robin-sun",
+   "name": {
+    "zh": "孙成兵",
+    "en": "Robin Sun"
+   },
+   "title": {
+    "zh": "SKG国际营销总监",
+    "en": "SKG Global Marketing Director"
+   },
+   "avatar": "/guests/robin-sun.jpg",
+   "sessions": []
+  },
+  {
+   "slug": "gordon-wang",
+   "name": {
+    "zh": "Gordon Wang",
+    "en": "Gordon Wang"
+   },
+   "title": {
+    "zh": "Moloco大中华区增长业务高级总监",
+    "en": "Senior Director of Growth Business, Greater China, Moloco"
+   },
+   "avatar": "/guests/gordon-wang.jpg",
+   "sessions": [
+    {
+     "id": "d2-15",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "19:40 - 20:10",
+     "title": {
+      "zh": "全球本地化营销秘籍",
+      "en": "Closed-Door Sharing : Secrets of Global Localization Marketing"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "lixing-wang",
+   "name": {
+    "zh": "王力行",
+    "en": "Lixing Wang"
+   },
+   "title": {
+    "zh": "华兴资本CEO",
+    "en": "CEO, HuaXing Capital"
+   },
+   "avatar": "/guests/lixing-wang.jpg",
+   "sessions": []
+  },
+  {
+   "slug": "wang-lu",
+   "name": {
+    "zh": "王璐",
+    "en": "Wang Lu"
+   },
+   "title": {
+    "zh": "钛媒体出海参考运营总监",
+    "en": "Director of Operations at TMTPost Glocalization Guide"
+   },
+   "avatar": "/guests/wang-lu.jpg",
+   "sessions": [
+    {
+     "id": "d3-3",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "智能时代，全球品牌科技新名片",
+      "en": "In the Age of Intelligence: The New Tech Identity of Global Brands"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d3-6",
+     "dayLabel": {
+      "zh": "1月8日",
+      "en": "Jan 8"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "智能硬件出海的生死关和护城河",
+      "en": "The Make-or-Break Challenges and Moats of Smart Hardware Going Global"
+     },
+     "role": "host"
+    }
+   ]
+  },
+  {
+   "slug": "tao-wang",
+   "name": {
+    "zh": "王弢",
+    "en": "Tao Wang"
+   },
+   "title": {
+    "zh": "深庭纪CEO",
+    "en": "Sentigent Technology CEO"
+   },
+   "avatar": "/guests/tao-wang.jpg",
+   "sessions": [
+    {
+     "id": "d2-6",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "13:30 - 14:30",
+     "title": {
+      "zh": "AI+硬件的\"最后一公里\"：从技术到场景的破局之道",
+      "en": "The “Last Mile” of AI + Hardware: Breaking Through from Technology to Real-World Scenarios"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "dr-xiao-song",
+   "name": {
+    "zh": "肖松",
+    "en": "Dr. Xiao Song"
+   },
+   "title": {
+    "zh": "西门子全球执行副总裁、西门子中国董事长、总裁兼首席执行官",
+    "en": "Global Executive Vice President; President and CEO Siemens Greater China; Chairman, President and CEO Siemens Ltd., China"
+   },
+   "avatar": "/guests/dr-xiao-song.jpg",
+   "sessions": [
+    {
+     "id": "d1-4",
+     "dayLabel": {
+      "zh": "1月6日",
+      "en": "Jan 6"
+     },
+     "time": "13:00 - 14:00",
+     "title": {
+      "zh": "AI重塑工业：从技术革命到产业新范式",
+      "en": "AI Reshaping Industry: From Technological Revolution to a New Industrial Paradigm"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "frank-yan",
+   "name": {
+    "zh": "严群",
+    "en": "Frank Yan"
+   },
+   "title": {
+    "zh": "国际信息显示学会（SID）全球下任主席、国际信息显示学会中国区总裁、福州大学特聘教授",
+    "en": "SID President-Elect, SID China CEO, Fuzhou University Professor"
+   },
+   "avatar": "/guests/frank-yan.jpg",
+   "sessions": [
+    {
+     "id": "d2-9",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "16:00 - 17:00",
+     "title": {
+      "zh": "技术突围・场景破局：中国RGB-Mini LED的全球进阶之路",
+      "en": "Technological Breakthroughs, Scenario Innovation: China’s RGB Mini LED Path to Global Advancement"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "dr-allen-yang",
+   "name": {
+    "zh": "Dr. Allen Yang",
+    "en": "Dr. Allen Yang"
+   },
+   "title": {
+    "zh": "加州大学伯克利 AI 竞速战队主席、加州大学伯克利Vive增强现实中心创始执行主任、Hitch Open 世界AI竞速锦标赛裁判委员会主席",
+    "en": "Founder, Hitch Open & Executive Director of FHL Vive Center for Enhanced Reality & Berkeley Defi Research Initiative at Berkeley"
+   },
+   "avatar": "/guests/dr-allen-yang.jpg",
+   "sessions": [
+    {
+     "id": "d2-4",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "11:30 - 12:30",
+     "title": {
+      "zh": "探索人工智能科技变革的未来热点",
+      "en": "Exploring Future Hotspots of AI-Driven Technological Transformation"
+     },
+     "role": "keynote"
+    }
+   ]
+  },
+  {
+   "slug": "rock-yang",
+   "name": {
+    "zh": "杨宇欣",
+    "en": "Rock Yang"
+   },
+   "title": {
+    "zh": "黑芝麻智能首席市场营销官",
+    "en": "Chief Marketing Officer, Black Sesame Technologies"
+   },
+   "avatar": "/guests/rock-yang.jpg",
+   "sessions": [
+    {
+     "id": "d2-3",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "10:30 - 11:30",
+     "title": {
+      "zh": "端侧智能的边界之争，谁会是下一个“AI原生终端”？",
+      "en": "The Battle for On-Device Intelligence: Who Will Be the Next “AI-Native Terminal”?"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "zhangxin-yang",
+   "name": {
+    "zh": "杨章欣",
+    "en": "Zhangxin Yang"
+   },
+   "title": {
+    "zh": "途灵科技创始人",
+    "en": "TourMind CEO"
+   },
+   "avatar": "/guests/zhangxin-yang.jpg",
+   "sessions": [
+    {
+     "id": "d2-8",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "从“实验室”到“生活间”：具身智能的商业化破局与生态构建",
+      "en": "From the “Lab” to Everyday Life: Commercial Breakthroughs and Ecosystem Building for Embodied Intelligence"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "hongjiang-zhang",
+   "name": {
+    "zh": "张宏江",
+    "en": "Hongjiang Zhang"
+   },
+   "title": {
+    "zh": "源码资本投资合伙人，美国国家工程院院士",
+    "en": "Investment Partner of Source Code Capital, Foreign Academician of National Academy of Engineering"
+   },
+   "avatar": "/guests/hongjiang-zhang.jpg",
+   "sessions": [
+    {
+     "id": "d2-2",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "09:30 - 10:30",
+     "title": {
+      "zh": "AI及下一代产业趋势",
+      "en": "AI and Next-Generation Industry Trends"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "lu-zhang",
+   "name": {
+    "zh": "张璐",
+    "en": "Lu Zhang"
+   },
+   "title": {
+    "zh": "Fusion Fund 创始合伙人",
+    "en": "Founding Partner, Fusion Fund"
+   },
+   "avatar": "/guests/lu-zhang.jpg",
+   "sessions": [
+    {
+     "id": "d1-5",
+     "dayLabel": {
+      "zh": "1月6日",
+      "en": "Jan 6"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "AI投资风向标：捕捉下一轮技术浪潮",
+      "en": "AI Investment Barometer: Capturing the Next Wave of Technological Innovation"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "jany-hejuan-zhao",
+   "name": {
+    "zh": "赵何娟",
+    "en": "Jany Hejuan Zhao"
+   },
+   "title": {
+    "zh": "NextFin.AI 创始人兼CEO；钛媒体集团董事长；Barron's巴伦中国出版人",
+    "en": "Founder and CEO of NextFin.AI, the Founder, Chair & CEO of TMTPost Group and the Publisher of Barron’s China"
+   },
+   "avatar": "/guests/jany-hejuan-zhao.jpg",
+   "sessions": [
+    {
+     "id": "d1-5",
+     "dayLabel": {
+      "zh": "1月6日",
+      "en": "Jan 6"
+     },
+     "time": "14:30 - 15:30",
+     "title": {
+      "zh": "AI投资风向标：捕捉下一轮技术浪潮",
+      "en": "AI Investment Barometer: Capturing the Next Wave of Technological Innovation"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d2-2",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "09:30 - 10:30",
+     "title": {
+      "zh": "AI及下一代产业趋势",
+      "en": "AI and Next-Generation Industry Trends"
+     },
+     "role": "host"
+    },
+    {
+     "id": "d2-12",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "19:00 - 19:10",
+     "title": {
+      "zh": "主办方致辞",
+      "en": "Opening Remarks by the Organizer"
+     },
+     "role": "panel"
+    }
+   ]
+  },
+  {
+   "slug": "will-zhao",
+   "name": {
+    "zh": "赵优",
+    "en": "Will Zhao"
+   },
+   "title": {
+    "zh": "新石器无人车执行总裁",
+    "en": "NEOLIX Executive President"
+   },
+   "avatar": "/guests/will-zhao.jpg",
+   "sessions": []
+  },
+  {
+   "slug": "max-zhou",
+   "name": {
+    "zh": "周晨",
+    "en": "Max Zhou"
+   },
+   "title": {
+    "zh": "灵巧智能CEO",
+    "en": "DexRobot CEO"
+   },
+   "avatar": "/guests/max-zhou.jpg",
+   "sessions": [
+    {
+     "id": "d2-6",
+     "dayLabel": {
+      "zh": "1月7日",
+      "en": "Jan 7"
+     },
+     "time": "13:30 - 14:30",
+     "title": {
+      "zh": "AI+硬件的\"最后一公里\"：从技术到场景的破局之道",
+      "en": "The “Last Mile” of AI + Hardware: Breaking Through from Technology to Real-World Scenarios"
+     },
+     "role": "panel"
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "id": "d1-1",
+   "day": 1,
+   "dayLabel": {
+    "zh": "1月6日",
+    "en": "Jan 6"
+   },
+   "time": "",
+   "title": {
+    "zh": "上午：直播探展",
+    "en": "Morning Session：Live CES Tour"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d1-2",
+   "day": 1,
+   "dayLabel": {
+    "zh": "1月6日",
+    "en": "Jan 6"
+   },
+   "time": "10:00 - 12:00",
+   "title": {
+    "zh": "直击CES 2026：寻找AI与物理世界融合的生活样本",
+    "en": "Live from CES 2026: Exploring Real-World Living Scenarios Where AI Meets the Physical World"
+   },
+   "kind": "session",
+   "members": []
+  },
+  {
+   "id": "d1-3",
+   "day": 1,
+   "dayLabel": {
+    "zh": "1月6日",
+    "en": "Jan 6"
+   },
+   "time": "",
+   "title": {
+    "zh": "下午：AI及下一代产业趋势",
+    "en": "Afternoon Session：AI and Next-Generation Industry Trends"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d1-4",
+   "day": 1,
+   "dayLabel": {
+    "zh": "1月6日",
+    "en": "Jan 6"
+   },
+   "time": "13:00 - 14:00",
+   "title": {
+    "zh": "AI重塑工业：从技术革命到产业新范式",
+    "en": "AI Reshaping Industry: From Technological Revolution to a New Industrial Paradigm"
+   },
+   "kind": "session",
+   "members": [
+    "dr-xiao-song",
+    "xiangming-liu"
+   ]
+  },
+  {
+   "id": "d1-5",
+   "day": 1,
+   "dayLabel": {
+    "zh": "1月6日",
+    "en": "Jan 6"
+   },
+   "time": "14:30 - 15:30",
+   "title": {
+    "zh": "AI投资风向标：捕捉下一轮技术浪潮",
+    "en": "AI Investment Barometer: Capturing the Next Wave of Technological Innovation"
+   },
+   "kind": "session",
+   "members": [
+    "lu-zhang",
+    "jany-hejuan-zhao"
+   ]
+  },
+  {
+   "id": "d1-6",
+   "day": 1,
+   "dayLabel": {
+    "zh": "1月6日",
+    "en": "Jan 6"
+   },
+   "time": "17:00 - 19:00",
+   "title": {
+    "zh": "联想 Tech World@CES",
+    "en": "Lenovo Tech World@CES"
+   },
+   "kind": "session",
+   "members": []
+  },
+  {
+   "id": "d2-1",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "",
+   "title": {
+    "zh": "上午：AI落地场景",
+    "en": "Morning Session：AI Application Scenarios"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d2-2",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "09:30 - 10:30",
+   "title": {
+    "zh": "AI及下一代产业趋势",
+    "en": "AI and Next-Generation Industry Trends"
+   },
+   "kind": "session",
+   "members": [
+    "hongjiang-zhang",
+    "jany-hejuan-zhao"
+   ]
+  },
+  {
+   "id": "d2-3",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "10:30 - 11:30",
+   "title": {
+    "zh": "端侧智能的边界之争，谁会是下一个“AI原生终端”？",
+    "en": "The Battle for On-Device Intelligence: Who Will Be the Next “AI-Native Terminal”?"
+   },
+   "kind": "session",
+   "members": [
+    "rock-yang",
+    "zhaoen-dai",
+    "xiangming-liu"
+   ]
+  },
+  {
+   "id": "d2-4",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "11:30 - 12:30",
+   "title": {
+    "zh": "探索人工智能科技变革的未来热点",
+    "en": "Exploring Future Hotspots of AI-Driven Technological Transformation"
+   },
+   "kind": "session",
+   "members": [
+    "dr-allen-yang"
+   ]
+  },
+  {
+   "id": "d2-5",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "",
+   "title": {
+    "zh": "下午：AI+硬件，全球大爆发",
+    "en": "Afternoon Session：AI + Hardware: A Global Explosion"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d2-6",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "13:30 - 14:30",
+   "title": {
+    "zh": "AI+硬件的\"最后一公里\"：从技术到场景的破局之道",
+    "en": "The “Last Mile” of AI + Hardware: Breaking Through from Technology to Real-World Scenarios"
+   },
+   "kind": "session",
+   "members": [
+    "tao-wang",
+    "max-zhou"
+   ]
+  },
+  {
+   "id": "d2-7",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "14:00 - 15:00",
+   "title": {
+    "zh": "AI将如何重塑我们的生活与生产？",
+    "en": "How Will AI Reshape Our Lives and Work?"
+   },
+   "kind": "session",
+   "members": [
+    "abulikemu-abulimiti-amu",
+    "xiangming-liu"
+   ]
+  },
+  {
+   "id": "d2-8",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "14:30 - 15:30",
+   "title": {
+    "zh": "从“实验室”到“生活间”：具身智能的商业化破局与生态构建",
+    "en": "From the “Lab” to Everyday Life: Commercial Breakthroughs and Ecosystem Building for Embodied Intelligence"
+   },
+   "kind": "session",
+   "members": [
+    "ge-jin",
+    "zhangxin-yang",
+    "jase-qiang",
+    "chenxing-shi",
+    "liang-chen"
+   ]
+  },
+  {
+   "id": "d2-9",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "16:00 - 17:00",
+   "title": {
+    "zh": "技术突围・场景破局：中国RGB-Mini LED的全球进阶之路",
+    "en": "Technological Breakthroughs, Scenario Innovation: China’s RGB Mini LED Path to Global Advancement"
+   },
+   "kind": "session",
+   "members": [
+    "wei-li",
+    "frank-yan",
+    "xiangming-liu"
+   ]
+  },
+  {
+   "id": "d2-10",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "",
+   "title": {
+    "zh": "中国创新之夜晚宴",
+    "en": "China Innovation Night Reception Dinner"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d2-11",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "18:30 - 19:00",
+   "title": {
+    "zh": "签到",
+    "en": "Check-in"
+   },
+   "kind": "session",
+   "members": []
+  },
+  {
+   "id": "d2-12",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "19:00 - 19:10",
+   "title": {
+    "zh": "主办方致辞",
+    "en": "Opening Remarks by the Organizer"
+   },
+   "kind": "session",
+   "members": [
+    "jany-hejuan-zhao"
+   ]
+  },
+  {
+   "id": "d2-13",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "19:10 - 19:30",
+   "title": {
+    "zh": "中美差异视角下的智能消费电子及本地化风险",
+    "en": "Closed-Door Briefing: Smart Consumer Electronics Through the Lens of China–U.S. Differences and Localization Risks"
+   },
+   "kind": "session",
+   "members": [
+    "david-kaplan"
+   ]
+  },
+  {
+   "id": "d2-14",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "19:30 - 19:40",
+   "title": {
+    "zh": "全球化品牌的避坑经验",
+    "en": "Exclusive Case Study: Lessons Learned from Global Brands on Avoiding Pitfalls"
+   },
+   "kind": "session",
+   "members": []
+  },
+  {
+   "id": "d2-15",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "19:40 - 20:10",
+   "title": {
+    "zh": "全球本地化营销秘籍",
+    "en": "Closed-Door Sharing : Secrets of Global Localization Marketing"
+   },
+   "kind": "session",
+   "members": [
+    "charlie-ruan",
+    "megan-ramm",
+    "gordon-wang"
+   ]
+  },
+  {
+   "id": "d2-16",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "20:10 - 20:30",
+   "title": {
+    "zh": "CES 2026 创新价值榜单发布",
+    "en": "CES 2026 Innovation Value Rankings Announcement"
+   },
+   "kind": "session",
+   "members": []
+  },
+  {
+   "id": "d2-17",
+   "day": 2,
+   "dayLabel": {
+    "zh": "1月7日",
+    "en": "Jan 7"
+   },
+   "time": "20:30 - 20:40",
+   "title": {
+    "zh": "创新之夜抽奖及公布",
+    "en": "Innovation Night Raffle & Announcement"
+   },
+   "kind": "session",
+   "members": []
+  },
+  {
+   "id": "d3-1",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "",
+   "title": {
+    "zh": "上午：科技新生态与全球化品牌",
+    "en": "Morning Session：The New Technology Ecosystem and Global Brands"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d3-2",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "10:00 - 10:30",
+   "title": {
+    "zh": "从“中国服务”到“全球智能”：全栈能力如何破局海外市场",
+    "en": "From “China Services” to “Global Intelligence”: How Full-Stack Capabilities Break into Overseas Markets"
+   },
+   "kind": "session",
+   "members": [
+    "li-huang",
+    "xiangming-liu"
+   ]
+  },
+  {
+   "id": "d3-3",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "10:30 - 11:30",
+   "title": {
+    "zh": "智能时代，全球品牌科技新名片",
+    "en": "In the Age of Intelligence: The New Tech Identity of Global Brands"
+   },
+   "kind": "session",
+   "members": [
+    "micheal-meng",
+    "jian-huang",
+    "lyn-lu",
+    "wang-lu"
+   ]
+  },
+  {
+   "id": "d3-4",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "",
+   "title": {
+    "zh": "下午：从全球化到本地化",
+    "en": "Afternoon Session：From Globalization to Localization"
+   },
+   "kind": "section",
+   "members": []
+  },
+  {
+   "id": "d3-5",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "13:30 - 14:30",
+   "title": {
+    "zh": "全球创新demo show",
+    "en": "Global Innovation Demo Show"
+   },
+   "kind": "session",
+   "members": [
+    "james-fang",
+    "ningzhe-hou"
+   ]
+  },
+  {
+   "id": "d3-6",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "14:30 - 15:30",
+   "title": {
+    "zh": "智能硬件出海的生死关和护城河",
+    "en": "The Make-or-Break Challenges and Moats of Smart Hardware Going Global"
+   },
+   "kind": "session",
+   "members": [
+    "woo-hu",
+    "fei-ruan",
+    "noah-herschman",
+    "wang-lu"
+   ]
+  },
+  {
+   "id": "d3-7",
+   "day": 3,
+   "dayLabel": {
+    "zh": "1月8日",
+    "en": "Jan 8"
+   },
+   "time": "15:30 - 16:30",
+   "title": {
+    "zh": "出海实战攻略之2.0",
+    "en": "Global Expansion Playbook 2.0"
+   },
+   "kind": "session",
+   "members": [
+    "jihong-shi",
+    "tiger-feng",
+    "liping-ma",
+    "jasmine-jiang",
+    "greg-liu"
+   ]
+  }
+ ]
+}

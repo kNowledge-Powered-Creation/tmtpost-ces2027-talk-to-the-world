@@ -1,0 +1,393 @@
+/* ==========================================================================
+   新闻板块（专题数据卡片网格）—— 钛媒体 2027 CES「Talk to the World」活动页
+   设计要求：等宽卡片网格、默认 4 条、窄屏自适应且无横向溢出。
+   配色沿用钛媒体活动站调性：墨黑底 + 品牌红 var(--site-accent-strong) + 暖金点缀。
+   ========================================================================== */
+
+.news {
+  --news-bg: var(--site-bg);
+  --news-surface: var(--site-bg-elevated);
+  --news-surface-soft: var(--site-bg-elevated);
+  --news-line: var(--site-line-1);
+  --news-text: var(--site-text);
+  --news-text-dim: var(--site-text-faint);
+  --news-brand: var(--site-accent-strong);
+  --news-gold: var(--site-amber-fg);
+  --news-radius: 14px;
+
+  position: relative;
+  background:
+    radial-gradient(120% 80% at 12% 0%, var(--site-accent-soft), transparent 58%),
+    var(--news-bg);
+  color: var(--news-text);
+  padding: clamp(48px, 7vw, 96px) 0;
+  overflow-x: clip;
+}
+
+.news__inner {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 40px);
+  box-sizing: border-box;
+}
+
+.news__header {
+  max-width: 760px;
+  margin: 0 0 clamp(24px, 4vw, 40px);
+}
+
+.news__kicker {
+  margin: 0 0 14px;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--news-gold);
+}
+
+.news__heading-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 20px;
+}
+
+.news__title {
+  margin: 0;
+  font-size: clamp(26px, 3.4vw, 40px);
+  line-height: 1.22;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.news__source-link {
+  font-size: 13px;
+  color: var(--news-text-dim);
+  text-decoration: none;
+  border-bottom: 1px solid var(--site-text-faint);
+  padding-bottom: 2px;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.news__source-link:hover,
+.news__source-link:focus-visible {
+  color: var(--news-gold);
+  border-color: var(--news-gold);
+}
+
+.news__intro {
+  margin: 16px 0 0;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--news-text-dim);
+}
+
+.news__status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+  padding: 20px 22px;
+  border: 1px solid var(--news-line);
+  border-radius: var(--news-radius);
+  background: var(--news-surface);
+  color: var(--news-text-dim);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.news__status strong {
+  color: var(--news-text);
+  font-weight: 600;
+}
+
+.news__retry {
+  appearance: none;
+  border: 1px solid var(--news-brand);
+  background: transparent;
+  color: var(--news-text);
+  font: inherit;
+  font-size: 13px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.news__retry:hover,
+.news__retry:focus-visible {
+  background: var(--news-brand);
+}
+
+/* --- 等宽卡片网格 ---------------------------------------------------------
+   列宽用 minmax(0, 1fr) 兜住长标题/长 URL 造成的撑破，保证同排卡片等宽，
+   并且在任何视口宽度下都不会产生横向滚动。
+   ------------------------------------------------------------------------ */
+.news__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news__cell {
+  display: flex;
+  min-width: 0;
+}
+
+.news__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-top: clamp(22px, 3vw, 34px);
+  padding-top: clamp(18px, 2.4vw, 26px);
+  border-top: 1px solid var(--news-line);
+}
+
+.news__count {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--news-text-dim);
+}
+
+.news__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  appearance: none;
+  border: 1px solid var(--site-line-3);
+  background: var(--site-overlay-1);
+  color: var(--news-text);
+  font: inherit;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  padding: 11px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.news__toggle:hover,
+.news__toggle:focus-visible {
+  border-color: var(--news-brand);
+  background: var(--site-accent-soft);
+}
+
+.news__toggle-icon {
+  width: 14px;
+  height: 14px;
+  transition: transform 0.25s ease;
+}
+
+.news__toggle-icon--up {
+  transform: rotate(180deg);
+}
+
+/* --- 卡片 ----------------------------------------------------------------- */
+.news-card {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  background: var(--news-surface);
+  border: 1px solid var(--news-line);
+  border-radius: var(--news-radius);
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.news-card:hover,
+.news-card:focus-within {
+  transform: translateY(-3px);
+  border-color: var(--site-accent-plate);
+  box-shadow: 0 18px 36px var(--site-scrim);
+}
+
+.news-card__link {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.news-card__media {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--news-surface-soft);
+  overflow: hidden;
+}
+
+.news-card__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.news-card:hover .news-card__image {
+  transform: scale(1.04);
+}
+
+.news-card__kind {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--site-scrim);
+  color: var(--news-gold);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  backdrop-filter: blur(4px);
+}
+
+.news-card--flash .news-card__kind {
+  color: var(--site-live);
+}
+
+.news-card__duration {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--site-scrim-strong);
+  color: var(--news-text);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.news-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 16px 18px;
+  min-width: 0;
+}
+
+.news-card__title {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--news-text);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.news-card__summary {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.66;
+  color: var(--news-text-dim);
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+
+.news-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: auto;
+  padding-top: 4px;
+  font-size: 12px;
+  color: var(--news-text-dim);
+}
+
+.news-card__source {
+  color: var(--news-gold);
+}
+
+.news-card__time,
+.news-card__reads {
+  font-variant-numeric: tabular-nums;
+}
+
+/* 无封面条目：媒体区退化为细色带，卡片高度仍与同排一致。 */
+.news-card--plain .news-card__media {
+  aspect-ratio: 16 / 9;
+  background: linear-gradient(135deg, var(--site-accent-soft), var(--site-scrim-strong));
+}
+
+/* --- 窄屏自适应 -----------------------------------------------------------
+   1024px 以下两列、560px 以下单列；所有列均为 1fr，卡片保持等宽且不溢出。
+   ------------------------------------------------------------------------ */
+@media (max-width: 1024px) {
+  .news__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .news__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .news__footer {
+    justify-content: flex-start;
+  }
+
+  .news__toggle {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .news-card__title {
+    font-size: 15px;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-card,
+  .news-card__image,
+  .news__toggle-icon {
+    transition: none;
+  }
+
+  .news-card:hover,
+  .news-card:focus-within {
+    transform: none;
+  }
+}
+/* --- 活动页外壳（本板块独立预览用） -------------------------------------- */
+.page-shell {
+  min-height: 100vh;
+  background: var(--site-bg);
+  color: var(--site-text);
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC",
+    system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page-shell *,
+.page-shell *::before,
+.page-shell *::after {
+  box-sizing: border-box;
+}
+
+.news__note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--site-text-muted);
+}

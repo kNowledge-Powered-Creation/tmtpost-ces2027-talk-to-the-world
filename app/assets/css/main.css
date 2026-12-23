@@ -1,0 +1,164 @@
+/* ==========================================================================
+   全站基础样式。
+   颜色一律来自主 KV 派生的视觉基准（`app/design/visual-baseline.ts` →
+   `app/assets/css/visual-baseline.css` 生成的 `--site-*` / `--kv-*` 自定义属性）。
+   本文件只做两件事：给历史命名的语义别名挂到令牌上，以及基础排版。
+   任何板块都不得在此之后自造字面色值。
+   ========================================================================== */
+
+:root {
+  /* 底色与层次 → KV 深空墨 */
+  --ink: var(--site-bg);
+  --ink-2: var(--site-bg-elevated);
+  --ink-3: var(--site-surface);
+  --paper: var(--site-text);
+
+  /* 前景 */
+  --on-dark: var(--site-text);
+  --on-dark-2: var(--site-text-muted);
+  --on-dark-3: var(--site-text-faint);
+  --line-dark: var(--site-line-1);
+
+  /* 品牌与强调 → KV 星核暖金 / 品红 / 电光蓝 */
+  --acid: var(--site-amber-fg);
+  --gold: var(--site-amber);
+  --gold-dim: var(--site-amber);
+  --live: var(--site-live);
+  --c-blue: var(--kv-blue);
+  --c-violet: var(--kv-violet);
+  --c-magenta: var(--kv-magenta);
+  --c-orange: var(--kv-red);
+  --c-gold: var(--site-highlight);
+  --c-green: var(--kv-gold);
+  --spectrum: linear-gradient(
+    90deg,
+    var(--c-blue),
+    var(--c-violet) 22%,
+    var(--c-magenta) 42%,
+    var(--c-orange) 60%,
+    var(--c-gold) 78%,
+    var(--c-green)
+  );
+
+  /* 字体：中文优先常用中文字体，禁止用日文字体充数 */
+  --font-sans: 'PingFang SC', 'HarmonyOS Sans SC', 'Noto Sans SC', 'Microsoft YaHei', 'Heiti SC',
+    system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'SF Pro Display', 'Helvetica Neue', 'PingFang SC', 'Noto Sans SC',
+    'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace;
+  --hero-font-sans: var(--font-display);
+
+  /* 版式节奏（与视觉基准的 layout 令牌同源） */
+  --sec-y: var(--site-section-y);
+  --head-gap: var(--site-head-gap);
+  --gap: var(--site-gap);
+  --pad: var(--site-pad);
+  --ease: var(--site-ease-out);
+
+  /* 票务板块换肤接口默认值 */
+  --tk-bg: var(--ink-2);
+  --tk-bg-glow-a: var(--site-accent-soft);
+  --tk-bg-glow-b: var(--site-amber-soft);
+  --tk-fg: var(--on-dark);
+  --tk-fg-dim: var(--on-dark-2);
+  --tk-fg-muted: var(--on-dark-3);
+  --tk-accent: var(--site-amber-fg);
+  --tk-accent-ink: var(--site-bg);
+  --tk-accent-soft: var(--site-amber-soft);
+  --tk-border: var(--line-dark);
+  --tk-card-bg-from: var(--site-overlay-1);
+  --tk-card-bg-to: var(--site-overlay-1);
+  --tk-section-pad-y: var(--sec-y);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--site-gradient-ground);
+  background-attachment: fixed;
+  color: var(--on-dark);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--site-accent-fg);
+  outline-offset: 3px;
+}
+
+.shell {
+  width: min(1240px, 100%);
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 40px);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  z-index: 100;
+  padding: 10px 18px;
+  background: var(--site-accent-fg);
+  color: var(--site-on-accent);
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top 0.2s var(--ease);
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "tmtpost-ces-2027-talk-to-the-world",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "钛媒体 2027 CES「Talk to the World」活动官网（Nuxt 4 + Vue 3 + TypeScript，SSR 首屏直出，中英双语）",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "start": "node .output/server/index.mjs",
+    "preview": "node .output/server/index.mjs",
+    "postinstall": "nuxt prepare",
+    "check:parity": "node --experimental-strip-types scripts/check-i18n-parity.mjs",
+    "check:contract": "node scripts/contract-check.mjs",
+    "check:features": "node --experimental-strip-types scripts/verify-features.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "e2e": "node scripts/browser-e2e.mjs",
+    "tokens": "node --experimental-strip-types scripts/gen-tokens.ts",
+    "verify:all": "node --experimental-strip-types scripts/check-i18n-parity.mjs && node scripts/contract-check.mjs && node --experimental-strip-types scripts/verify-features.mjs && node scripts/smoke.mjs && node scripts/browser-e2e.mjs"
+  },
+  "dependencies": {
+    "@nuxtjs/i18n": "^10.8.0",
+    "nuxt": "4.7.1",
+    "vue": "3.5.47",
+    "vue-router": "^5.7.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "playwright": "1.49.1",
+    "jiti": "^2.6.1"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
